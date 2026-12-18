@@ -13,3 +13,10 @@ When a callback performs multiple operations or represents a meaningful action, 
 
 - The function name communicates its purpose.
 - It makes reading all the code that runs on startup easier.
+
+
+---
+When you have time, please check the Lighthouse Accessibility Scores for both the Show and Episode listing pages **in Snapshot mode** to ensure there are no accessibility issues that need to be addressed.(This is an optional change)
+
+<img width="335" height="349" alt="image" src="https://github.com/user-attachments/assets/7383e9e0-dd55-4d7c-b15a-c6dae681cfde" />
+
