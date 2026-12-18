@@ -4,9 +4,16 @@ Although both achieve the same thing, async/await + try/catch generally makes as
 
 ---
 
-`request` is a promise that can reject with an error. However, this condition will always evaluate to `true` for subsequent requests to the same URL.
+The value stored in the map is a promise. Is it possible for this promise to reject with an error? If the first request to a URL fails (e.g., due to a temporary loss of Wi-Fi connectivity), subsequent requests will find that the if-condition on line 5 evaluates to `false`, and line 16 will return the same rejected promise.
 
-If the initial request to a given `url` fails (e.g., due to a temporary loss of Wi-Fi connectivity), all subsequent requests to the same `url` will return the same error.
+Could you improve the code so that data is cached only after it has been successfully fetched and decoded?
+
+---
+Note: As a general coding convention, I'd recommend using async/await over .then() when working with Promises.
+
+Although both achieve the same thing, async/await + try/catch generally makes asynchronous code easier to read and write.
+
+
 
 ---
 When a callback performs multiple operations or represents a meaningful action, it is a better practice to define it as a named function separately and then assign it as the callback.
